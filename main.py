@@ -63,7 +63,7 @@ def predict(data: home_info):
             'guestroom': data.guestroom,
             'basement': data.basement,
             'hotwaterheating': data.hotwaterheating,
-            'airconditioning': data.hotwaterheating,
+            'airconditioning': data.airconditioning,
             'parking': data.parking,
             'prefarea': data.prefarea,
             'furnishingstatus': data.furnishingstatus
